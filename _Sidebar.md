@@ -1,1 +1,0 @@
-[Home](https://github.com/dfmgr/installer/wiki/index.md)
